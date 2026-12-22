@@ -50,7 +50,7 @@ public class HelloWorldTest
 
     private static final Logger logger = LoggerFactory.getLogger(HelloWorldTest.class);
 
-    private static final String versionData = ProgramId.VERSION;
+    private static final String versionData = "4.0";
 
     private static final AttrData attrData = new AttrData(
             new BigDecimal(1),

@@ -63,7 +63,7 @@ public class ScorePartTest
      * </score-part>
      * </part-list>
      */
-    private static final String versionData = ProgramId.VERSION;
+    private static final String versionData = "4.0";
 
     private static final int dataNb = 2;
 

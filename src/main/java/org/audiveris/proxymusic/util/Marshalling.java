@@ -93,14 +93,17 @@ public abstract class Marshalling
     private static final List<String> XLINK_ATTRIBUTES =
             Arrays.asList("href", "type", "role", "title", "show", "actuate");
 
+    /** The MusicXML version written in the output, not to be confused with ProxyMusic version. */
+    public static final String MUSICXML_VERSION = "4.0";
+
     /** The DOCTYPE statement for PARTWISE. */
     private static final String PARTWISE_DOCTYPE_LINE =
-            "<!DOCTYPE score-partwise PUBLIC \"-//Recordare//DTD MusicXML " + ProgramId.VERSION
+            "<!DOCTYPE score-partwise PUBLIC \"-//Recordare//DTD MusicXML " + MUSICXML_VERSION
                     + " Partwise//EN\" \"http://www.musicxml.org/dtds/partwise.dtd\">";
 
     /** The DOCTYPE statement for OPUS. */
     private static final String OPUS_DOCTYPE_LINE =
-            "<!DOCTYPE opus PUBLIC \"-//Recordare//DTD MusicXML " + ProgramId.VERSION
+            "<!DOCTYPE opus PUBLIC \"-//Recordare//DTD MusicXML " + MUSICXML_VERSION
                     + " Opus//EN\" \"http://www.musicxml.org/dtds/opus.dtd\">";
 
     //~ Constructors -------------------------------------------------------------------------------
@@ -337,7 +340,7 @@ public abstract class Marshalling
         ObjectFactory factory = new ObjectFactory();
 
         // Inject version
-        scorePartwise.setVersion(ProgramId.VERSION);
+        scorePartwise.setVersion(MUSICXML_VERSION);
 
         // Inject signature if so desired
         if (injectSignature) {
